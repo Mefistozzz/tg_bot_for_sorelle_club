@@ -29,7 +29,7 @@ WELCOME_TEXT = (
 )
 
 MAP_TEXT = (
-    "Подборки лучших мест Москвы  для девушек в Яндекс Картах:\n\n"
+    "Подборки лучших мест Москвы для девушек в Яндекс Картах:\n\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=7GUXDbw7">'
     "Классные бары</a>\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=uEFKTT_A">'
@@ -44,8 +44,8 @@ MAP_TEXT = (
     "Места для прогулок</a>\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=moVOfdsm">'
     "Красивые здания</a>\n\n"
-    "<i>Спасибо, что присоединились!</i>\n"
-    "<i>Карты будут постоянно пополняться новыми локациями.</i>"
+    "<i>Спасибо за подписку, в благодарность дарю тебе СКИДКУ 500₽ на любое мероприятие Sorelle club! </i\n\n"
+    "<i>Чтобы ее получить, при записи напиши кодовое слово «КАРТА»</i>"
 )
 
 logging.basicConfig(level=logging.INFO)
