@@ -19,7 +19,7 @@ load_dotenv()
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 BOT_PROXY = os.getenv("BOT_PROXY") or None
-CHANNEL_USERNAME = "liza_davay_shodim"
+CHANNEL_USERNAME = "sorelleclub"
 CHANNEL_ID = f"@{CHANNEL_USERNAME}"
 CHANNEL_URL = f"https://t.me/{CHANNEL_USERNAME}"
 
@@ -29,7 +29,7 @@ WELCOME_TEXT = (
 )
 
 MAP_TEXT = (
-    "Подборки моих любимых локаций Москвы в Яндекс Картах:\n\n"
+    "Подборки лучших мест Москвы  для девушек в Яндекс Картах:\n\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=7GUXDbw7">'
     "Классные бары</a>\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=uEFKTT_A">'
@@ -41,7 +41,9 @@ MAP_TEXT = (
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=1Ppe-nky">'
     "Кафе, где можно вкусно поесть</a>\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=H9IPV-8S">'
-    "Места для прогулок</a>\n\n"
+    "Места для прогулок</a>\n"
+    '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=moVOfdsm">'
+    "Красивые здания</a>\n\n"
     "<i>Спасибо, что присоединились!</i>\n"
     "<i>Карты будут постоянно пополняться новыми локациями.</i>"
 )
