@@ -30,8 +30,10 @@ WELCOME_TEXT = (
 
 MAP_TEXT = (
     "Подборки лучших мест Москвы для девушек в Яндекс Картах:\n\n"
+    '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=qI0dKmXJ">'
+    "Новогодние локации</a>\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=7GUXDbw7">'
-    "Классные бары</a>\n"
+        "Классные бары</a>\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=uEFKTT_A">'
     "Места для завтраков и бранчей</a>\n"
     '📍 <a href="https://yandex.ru/maps/?bookmarks%5BpublicId%5D=1tT7hv3O">'
